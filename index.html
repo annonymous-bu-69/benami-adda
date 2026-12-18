@@ -93,6 +93,13 @@ textarea:focus{border-color:var(--a)}
 textarea:disabled{opacity:.6}
 #send{width:44px;height:44px;flex:none;border-radius:50%;border:none;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;font-size:18px;cursor:pointer;box-shadow:0 4px 14px #ff4d6d55}
 #send:active{transform:scale(.88)}
+#rxb{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--ln);background:var(--card);color:var(--text);font-size:21px;cursor:pointer;line-height:1;padding:0}
+#rxb:active{transform:scale(.88)}
+#rxb:disabled{opacity:.5}
+#rpk{display:none;position:absolute;right:12px;bottom:100%;margin-bottom:6px;flex-wrap:wrap;justify-content:center;gap:2px;max-width:216px;padding:6px;background:var(--card);border:1px solid var(--ln);border-radius:18px;box-shadow:0 -8px 30px #0005;z-index:6}
+#rpk button{background:none;border:none;font-size:26px;cursor:pointer;padding:5px 7px;border-radius:12px;line-height:1}
+#rpk button:hover,#rpk button:active{background:var(--card2);transform:scale(1.15)}
+.rxl .rxe{font-size:22px;vertical-align:middle}
 .fw{position:relative;flex:1 1 0;min-height:0;display:flex;flex-direction:column}
 .dock{display:flex;flex-direction:column;justify-content:center;gap:1px;min-height:var(--dock);padding:4px 4px 2px}
 .dock .me-row{padding:0 2px 1px}
@@ -151,7 +158,7 @@ textarea::placeholder{color:var(--mute);opacity:.8}
     <div class="sub">BU-র বেনামী আড্ডা।<br>লগইন লাগবে না, লজ্জাও না।</div>
     <div class="h">এখন অনলাইনে — <span id="oc">১</span> জন</div>
     <div id="plist"></div>
-    <div class="h">🎨 থিম</div><div class="tbar"></div><div class="tcap"></div><div class="rules">📜 <b>ক্যাম্পাস রুলস</b><br>১. <b>@নাম</b> দিয়ে ট্যাগ করো<br>২. ↩ চাপলে রিপ্লাই<br>৩. ঝগড়া বাড়লে 🤖 প্রক্টর-বট রেগে চ্যাট ফ্রিজ করবে<br>৪. সাপ্লি, ভাইভা, রেজাল্ট লিখে দেখো কী হয় 😈</div>
+    <div class="h">🎨 থিম</div><div class="tbar"></div><div class="tcap"></div><div class="rules">📜 <b>ক্যাম্পাস রুলস</b><br>১. <b>@নাম</b> দিয়ে ট্যাগ করো<br>২. ↩ চাপলে রিপ্লাই<br>৩. ঝগড়া বাড়লে 🤖 প্রক্টর-বট রেগে চ্যাট ফ্রিজ করবে<br>৪. সাপ্লি, ভাইভা, রেজাল্ট লিখে দেখো কী হয় 😈<br>৫. 😊 চাপলে রিয়্যাক্ট, ৫ মিনিটে সর্বোচ্চ ১০টা<br>৬. বের হয়ে আবার ঢুকলে আগের চ্যাট দেখা যাবে না</div>
   </aside>
   <main>
     <header>
@@ -163,9 +170,9 @@ textarea::placeholder{color:var(--mute);opacity:.8}
     <div class="fw"><div id="feed"><div class="empty" id="empty"><big>🦗</big>এখনো কেউ কিছু বলেনি।<br>প্রথম বোকাটা তুমিই হও!</div></div>
     <button id="down">↓ নতুন মেসেজ</button></div>
     <footer>
-      <div id="ment"></div>
+      <div id="ment"></div><div id="rpk" role="menu" aria-label="রিয়্যাক্ট"></div>
       <div id="rbar"><div id="rtxt"></div><button class="rb" id="rx">✕</button></div>
-      <div class="box"><textarea id="inp" rows="1" maxlength="300" spellcheck="false" autocomplete="off" aria-label="মেসেজ" placeholder="কিছু বলো... (@ দিয়ে ট্যাগ, Enter = পাঠাও)"></textarea><button id="send" aria-label="পাঠাও">➤</button></div>
+      <div class="box"><textarea id="inp" rows="1" maxlength="300" spellcheck="false" autocomplete="off" aria-label="মেসেজ" placeholder="কিছু বলো... (@ দিয়ে ট্যাগ, Enter = পাঠাও)"></textarea><button id="rxb" aria-label="রিয়্যাক্ট" title="রিয়্যাক্ট (৫ মিনিটে সর্বোচ্চ ১০টা)">😊</button><button id="send" aria-label="পাঠাও">➤</button></div>
       <div class="dock"><div class="me-row">তুমি: <b id="myname"></b> <button class="link" id="reroll">🎲 নাম বদলাও</button></div><div class="credit">🎓 Made with ❤️ for BU</div></div>
     </footer>
   </main>
@@ -276,6 +283,7 @@ const stripM=t=>{mre.lastIndex=0;return t.replace(mre,"")};
 function addMsg(id,m){
   if(seen.has(id))return;
   if(!m||typeof m.c!=="string"||typeof m.n!=="string")return;m.c=m.c.slice(0,300);m.n=m.n.slice(0,60);
+  if(m.k==="react")return addReact(id,m);
   if(m.r&&(typeof m.r.n!=="string"||typeof m.r.c!=="string"||typeof m.r.i!=="string"))m.r=null;else if(m.r){m.r.n=m.r.n.slice(0,60);m.r.c=m.r.c.slice(0,80)}
   seen.add(id);msgs.set(id,m);
   if(!m.b&&!known.has(m.n)){known.add(m.n);rebuildRe()}
@@ -347,13 +355,51 @@ function showMent(){
   mbox.style.display="block";
 }
 
+/* ---------- react button (৫ মিনিটে সর্বোচ্চ ১০টা) ---------- */
+const EMOJIS=["👍","😂","❤️","😮","😢","🔥","😡","🎉"];
+const RX_MAX=10,RX_WIN=5*60*1000;
+function rxStamps(){let a=[];try{a=JSON.parse(store.get("bk_rx")||"[]")}catch(e){}const n=Date.now();return a.filter(x=>typeof x==="number"&&x<=n&&n-x<RX_WIN)}
+function rxAllow(){
+  const a=rxStamps();
+  if(a.length>=RX_MAX){
+    const w=Math.ceil((RX_WIN-(Date.now()-a[0]))/1000);
+    sys("⏳ ৫ মিনিটে সর্বোচ্চ "+bn(RX_MAX)+"টা রিয়্যাক্ট দেওয়া যায়। আরও "+bn(Math.floor(w/60))+" মিনিট "+bn(w%60)+" সেকেন্ড অপেক্ষা করো।","rxlim");
+    return false;
+  }
+  a.push(Date.now());store.set("bk_rx",JSON.stringify(a));return true;
+}
+function sendReact(e){if(frozen||!EMOJIS.includes(e)||!rxAllow())return;send({n:name,c:e,u:uid,k:"react"})}
+function addReact(id,m){
+  if(seen.has(id))return;seen.add(id);
+  if(!EMOJIS.includes(m.c))return;
+  const em=$("empty");if(em)em.remove();
+  const mine=m.u===uid,stick=nearBottom()||mine;
+  const s=document.createElement("div");s.className="sys rxl";
+  const nm=document.createElement("b");nm.textContent=mine?"তুমি":m.n;if(!mine)nm.style.color=hue(m.n);
+  const ex=document.createElement("span");ex.className="rxe";ex.textContent=m.c;
+  s.append(nm," ",ex);feed.append(s);
+  while(feed.children.length>150){const f=feed.firstChild;if(f.dataset&&f.dataset.id)msgs.delete(f.dataset.id);f.remove()}
+  if(stick){feed.scrollTop=feed.scrollHeight}else if(!mine){missed++;const dn=$("down");dn.style.display="block";dn.textContent="↓ "+bn(missed)+"টি নতুন"}
+  if(nowT()-(m.t||0)<12000)fx([m.c],mine?8:12);
+}
+const rpk=$("rpk"),rxb=$("rxb");
+EMOJIS.forEach(e=>{const b=document.createElement("button");b.textContent=e;b.setAttribute("aria-label","রিয়্যাক্ট "+e);b.onpointerdown=ev=>ev.preventDefault();b.onclick=()=>{rpk.style.display="none";sendReact(e)};rpk.append(b)});
+rxb.onclick=()=>{rpk.style.display=rpk.style.display==="flex"?"none":"flex"};
+rxb.addEventListener("pointerdown",e=>e.preventDefault());
+document.addEventListener("pointerdown",e=>{if(!e.target.closest("#rpk,#rxb"))rpk.style.display="none"});
+
 /* ---------- backend ---------- */
 let send,setMe=()=>{};
 if(DATABASE_URL&&window.firebase){
   firebase.initializeApp({databaseURL:DATABASE_URL});
   const db=firebase.database();
+  /* শুধু জয়েন করার পর থেকে আসা মেসেজ দেখাবে; বের হয়ে আবার এলে আগের চ্যাট দেখা যাবে না */
   db.ref(".info/serverTimeOffset").on("value",s=>off=s.val()||0);
-  db.ref("messages").orderByChild("t").limitToLast(80).on("child_added",s=>addMsg(s.key,s.val()));
+  db.ref(".info/serverTimeOffset").once("value").then(s=>{
+    off=s.val()||0;
+    const joinT=Date.now()+off;
+    db.ref("messages").orderByChild("t").startAt(joinT).limitToLast(80).on("child_added",s=>addMsg(s.key,s.val()));
+  });
   send=m=>{const r=db.ref("messages").push();r.set({...m,t:firebase.database.ServerValue.TIMESTAMP}).catch(()=>sys("⚠️ মেসেজ যায়নি। নেট বা ডাটাবেস পারমিশন চেক করো।","err"))};
   const me=db.ref("presence/"+uid+"-"+Math.random().toString(36).slice(2,7));
   setMe=()=>me.set({n:name,u:uid});
@@ -410,10 +456,10 @@ function afterOwn(m,hit){
   if(botAge>25000&&Math.random()<.55)for(const [re,l] of KW)if(re.test(m.c)){botSay(l);break}
 }
 function doFreeze(sec){
-  if(frozen)return;frozen=true;inp.disabled=true;$("send").disabled=true;
+  if(frozen)return;frozen=true;inp.disabled=true;$("send").disabled=true;rxb.disabled=true;rpk.style.display="none";
   fx(["🧊","❄️","🔥"],26,"red");document.body.classList.add("shake");setTimeout(()=>document.body.classList.remove("shake"),1100);
   const old=inp.placeholder;let n=sec;
-  const tick=()=>{inp.placeholder="🧊 প্রক্টর-বট চ্যাট ফ্রিজ করেছে... ঠান্ডা হও ("+bn(n)+")";if(n--<=0){clearInterval(iv);frozen=false;inp.disabled=false;$("send").disabled=false;inp.placeholder=old}};
+  const tick=()=>{inp.placeholder="🧊 প্রক্টর-বট চ্যাট ফ্রিজ করেছে... ঠান্ডা হও ("+bn(n)+")";if(n--<=0){clearInterval(iv);frozen=false;inp.disabled=false;$("send").disabled=false;rxb.disabled=false;inp.placeholder=old}};
   const iv=setInterval(tick,1000);tick();
 }
 setTimeout(()=>{if(!msgs.size)sys("স্বাগতম, "+name+"! 👋")},1600);
