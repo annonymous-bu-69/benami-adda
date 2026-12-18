@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>বেনামী আড্ডা · BU</title>
+<meta name="theme-color" content="#0d1613"><meta name="color-scheme" content="dark light">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🐟%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d1613;--glass:#13211cdd;--card:#18291f;--card2:#1f342a;--text:#eef6f1;--mute:#8aa398;--ln:#ffffff14;
+--a:#ffb703;--b:#ff4d6d;--me1:#ffb703;--me2:#fb8500;--me-t:#1b1200;--other:#1f342a;--bot1:#7c3aed;--bot2:#ec4899;
+--o1:#ffb703;--o2:#ff4d6d;--o3:#06d6a0;--ob:.28;--dock:62px}
+:root[data-theme=light]{color-scheme:light;--bg:#fff7e8;--glass:#fffaf0ee;--card:#fff;--card2:#f6ead2;--text:#2a2118;--mute:#8a7a66;--ln:#0000001a;--a:#c8431e;--b:#d90368;--me1:#e4572e;--me2:#f3a712;--me-t:#fff;--other:#f6ead2;--ob:.35}
+:root[data-theme=blackout]{--bg:#050403;--glass:#0d0a06ee;--card:#16110a;--card2:#221a0f;--text:#ffe8bf;--mute:#a89066;--ln:#ffd18a1a;--a:#ffb347;--b:#ff7a00;--me1:#ffcf70;--me2:#ff8c1a;--me-t:#1a0e00;--other:#221a0f;--o1:#ff9a1f;--o2:#7a3300;--o3:#2b1600;--ob:.3}
+:root[data-theme=red]{--bg:#1a0709;--glass:#260b10dd;--card:#2d1116;--card2:#3b1820;--text:#ffe9eb;--mute:#cb8f96;--a:#ff5a5f;--b:#ffd166;--me1:#ff5a5f;--me2:#c1121f;--me-t:#fff;--other:#3b1820;--o1:#ff1744;--o2:#ffb703;--o3:#7a0019;--ob:.3}
+:root[data-theme=gold]{--bg:#0a0f1f;--glass:#10172cdd;--card:#141c36;--card2:#1d2849;--text:#fff4d6;--mute:#9aa6cc;--a:#ffd700;--b:#ff9f1c;--me1:#ffd700;--me2:#f5a623;--me-t:#2a1c00;--other:#1d2849;--o1:#ffd700;--o2:#4361ee;--o3:#f72585;--ob:.25}
+:root[data-theme=tea]{--bg:#2a1b12;--glass:#35231add;--card:#3f2b1d;--card2:#4c3525;--text:#fbeedd;--mute:#cdb08f;--ln:#ffffff16;--a:#f0be78;--b:#e0784a;--me1:#f0be78;--me2:#cf8a33;--me-t:#2a1608;--other:#4c3525;--o1:#d4a373;--o2:#bc6c25;--o3:#606c38;--ob:.3}
+:root[data-theme=matrix]{--bg:#020a04;--glass:#04120aee;--card:#07190d;--card2:#0c2615;--text:#c4ffd2;--mute:#5fae7a;--ln:#39ff1422;--a:#39ff14;--b:#00e5a0;--me1:#39ff14;--me2:#00c97a;--me-t:#021208;--other:#0c2615;--bot1:#0f766e;--bot2:#14b8a6;--o1:#39ff14;--o2:#00e5a0;--o3:#065f46;--ob:.2}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden}
+@supports(height:100dvh){html,body{height:100dvh}}
+body{font-family:"Hind Siliguri",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);position:relative}
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bg i{position:absolute;width:60vmax;height:60vmax;border-radius:50%;background:radial-gradient(circle,var(--c) 0,#0000 68%);opacity:calc(var(--ob)*1.6);will-change:transform;animation:drift 22s ease-in-out infinite alternate}
+.bg i:nth-child(1){--c:var(--o1);left:-15vmax;top:-20vmax}
+.bg i:nth-child(2){--c:var(--o2);right:-20vmax;top:10vmax;animation-delay:-8s}
+.bg i:nth-child(3){--c:var(--o3);left:20vmax;bottom:-30vmax;animation-delay:-14s}
+:root[data-theme=blackout] .bg{animation:candle 2.6s steps(1) infinite}
+@keyframes candle{0%{opacity:1}20%{opacity:.8}40%{opacity:.95}60%{opacity:.7}80%{opacity:1}}
+@keyframes drift{to{transform:translate3d(6vmax,4vmax,0) scale(1.15)}}
+.app{position:relative;z-index:1;height:100%;max-width:1120px;margin:0 auto;display:grid;grid-template-columns:290px minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:0}
+aside{min-height:0;display:flex;flex-direction:column;padding:18px 14px;border-right:1px solid var(--ln);background:var(--glass);overflow:hidden}
+.brand{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.logo{font-size:34px;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px) rotate(-8deg)}}
+h1{font-size:25px;font-weight:700;line-height:1;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:12px;color:var(--mute);margin-bottom:14px;line-height:1.4}
+.h{font-size:11.5px;letter-spacing:.8px;color:var(--mute);margin:10px 4px 6px;font-weight:600}
+#plist{overflow-y:auto;flex:1;display:flex;flex-direction:column;gap:3px}
+.p{display:flex;align-items:center;gap:8px;padding:7px 9px;border-radius:10px;font-size:14px;cursor:pointer;background:transparent;border:none;color:var(--text);text-align:left;font-family:inherit}
+.p:hover{background:var(--card2)}
+.p i{width:8px;height:8px;border-radius:50%;flex:none;box-shadow:0 0 8px currentColor}
+.p span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rules{font-size:12px;color:var(--mute);line-height:1.6;padding:10px;border-radius:12px;background:var(--card);border:1px solid var(--ln);margin-top:8px}
+main{display:flex;flex-direction:column;min-width:0;min-height:0;height:100%;overflow:hidden;position:relative}
+header,footer{flex:none}
+header{display:none;align-items:center;gap:10px;padding:max(10px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) 10px max(14px,env(safe-area-inset-left));background:var(--glass);border-bottom:1px solid var(--ln)}
+header h1{font-size:21px}
+.sp{flex:1}
+.pill,.ic{background:var(--card);border:1px solid var(--ln);color:var(--text);border-radius:99px;font:inherit;font-size:12.5px;cursor:pointer;padding:6px 11px}
+.ic{width:40px;height:40px;border-radius:12px;padding:0;font-size:16px}
+.pill b{color:var(--a)}
+.dotg{display:inline-block;width:7px;height:7px;border-radius:50%;background:#2ecc71;margin-right:5px;box-shadow:0 0 8px #2ecc71}
+#banner{flex:none;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:13px;line-height:1.5;text-align:center;cursor:pointer;padding:8px 14px;background:#8882;background:color-mix(in srgb,var(--a) 13%,transparent);color:var(--a);border-bottom:1px solid var(--ln);transition:opacity .35s}
+#banner.fade{opacity:0}
+#feed{flex:1 1 0;min-height:0;overflow-y:auto;padding:16px 14px 8px;display:flex;flex-direction:column;gap:7px;overscroll-behavior:contain;contain:layout paint}
+.empty{margin:auto;text-align:center;color:var(--mute);font-size:14px;line-height:1.8}
+.empty big{display:block;font-size:46px}
+.msg{max-width:min(84%,560px);display:flex;flex-direction:column;gap:2px;animation:pop .18s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.97)}}
+.msg.me{align-self:flex-end;align-items:flex-end}
+.who{font-size:12px;font-weight:600;padding:0 8px;cursor:pointer}
+.bub{position:relative;padding:8px 13px;border-radius:18px 18px 18px 5px;background:var(--other);font-size:15.5px;line-height:1.5;overflow-wrap:anywhere;white-space:pre-wrap;box-shadow:0 2px 8px #0002;transition:box-shadow .3s}
+.me .bub{background:linear-gradient(135deg,var(--me1),var(--me2));color:var(--me-t);border-radius:18px 18px 5px 18px;font-weight:500}
+.msg.bot .bub{background:linear-gradient(135deg,var(--bot1),var(--bot2));color:#fff;font-weight:500;border-radius:18px;box-shadow:0 4px 18px #7c3aed55}
+.msg.bot.rage .bub{background:linear-gradient(135deg,#e11d48,#f97316);animation:rage .4s 3;box-shadow:0 4px 22px #e11d4877}
+@keyframes rage{25%{transform:translateX(-5px) rotate(-1deg)}75%{transform:translateX(5px) rotate(1deg)}}
+.msg.ment .bub{box-shadow:0 0 0 2px var(--a),0 0 22px #ffb70366}
+.msg.hl .bub{box-shadow:0 0 0 3px var(--b),0 0 24px var(--b)}
+.quote{font-size:12.5px;opacity:.9;border-left:3px solid currentColor;padding:2px 8px;margin-bottom:5px;border-radius:4px;background:#0000001f;cursor:pointer;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.quote b{display:block;font-size:11.5px}
+.mn{font-weight:700;background:#8883;background:color-mix(in srgb,currentColor 18%,transparent);padding:0 5px;border-radius:6px}
+.mn.self{background:#ffb703;color:#1b1200}
+.meta{font-size:10.5px;color:var(--mute);padding:0 8px;display:flex;gap:8px;align-items:center}
+.rb{background:none;border:none;color:var(--mute);cursor:pointer;font-size:13px;padding:7px 8px;margin:-7px -4px;opacity:.7}
+.rb:hover{opacity:1;color:var(--a)}
+.sys{align-self:center;max-width:92%;text-align:center;line-height:1.5;font-size:12px;color:var(--mute);background:var(--card);padding:5px 14px;border-radius:16px;border:1px solid var(--ln);margin:4px 0}
+#down{position:absolute;right:14px;bottom:12px;display:none;z-index:5;border:none;border-radius:99px;padding:7px 13px;background:var(--a);color:#1b1200;font:inherit;font-size:13px;font-weight:600;cursor:pointer;box-shadow:0 6px 18px #0006}
+footer{padding:8px max(12px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:var(--glass);border-top:1px solid var(--ln);position:relative}
+.me-row{font-size:12px;color:var(--mute);padding:0 6px 6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.me-row b{color:var(--text)}
+.link{background:none;border:none;color:var(--a);cursor:pointer;font:inherit;font-size:12px;text-decoration:underline;padding:0}
+#rbar{display:none;align-items:center;gap:8px;padding:6px 12px;margin-bottom:6px;border-radius:12px;background:var(--card);border-left:4px solid var(--a);font-size:13px}
+#rbar div{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--mute)}
+#rbar b{color:var(--text)}
+#ment{display:none;position:absolute;left:12px;right:12px;bottom:100%;max-height:200px;overflow-y:auto;background:var(--card);border:1px solid var(--ln);border-radius:14px;box-shadow:0 -8px 30px #0005;z-index:6;padding:4px}
+.box{display:flex;gap:8px;align-items:flex-end}
+textarea{flex:1;resize:none;max-height:110px;min-height:44px;padding:11px 15px;border-radius:22px;border:1px solid var(--ln);background:var(--card);color:var(--text);font:inherit;font-size:16px;outline:none}
+textarea:focus{border-color:var(--a)}
+textarea:disabled{opacity:.6}
+#send{width:44px;height:44px;flex:none;border-radius:50%;border:none;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;font-size:18px;cursor:pointer;box-shadow:0 4px 14px #ff4d6d55}
+#send:active{transform:scale(.88)}
+.fw{position:relative;flex:1 1 0;min-height:0;display:flex;flex-direction:column}
+.dock{display:flex;flex-direction:column;justify-content:center;gap:1px;min-height:var(--dock);padding:4px 4px 2px}
+.dock .me-row{padding:0 2px 1px}
+.credit{font-size:10px;color:var(--mute);padding:0 2px;opacity:.6}
+#fx{position:fixed;inset:0;z-index:50;pointer-events:none;overflow:hidden}
+#fx .pt{position:absolute;top:-8vh;will-change:transform;animation:fall linear forwards}
+@keyframes fall{to{transform:translate3d(var(--dx),115vh,0) rotate(var(--r))}}
+#fx.red::before,#fx.flick::before{content:"";position:absolute;inset:0}
+#fx.red::before{background:radial-gradient(circle,#0000 30%,#ff1744aa);animation:redp .5s 4}
+@keyframes redp{50%{opacity:.2}}
+#fx.flick::before{background:#000;animation:fl .9s steps(2) 3}
+@keyframes fl{0%{opacity:0}30%{opacity:.85}60%{opacity:.1}100%{opacity:.7}}
+body.shake .app{animation:shk .5s 2}
+@keyframes shk{20%{transform:translate(-6px,3px)}40%{transform:translate(6px,-3px)}60%{transform:translate(-4px,-2px)}80%{transform:translate(4px,2px)}}
+#scrim{display:none}
+@media(max-width:860px){
+ .app{grid-template-columns:minmax(0,1fr)}
+ aside{position:fixed;z-index:30;left:0;top:0;bottom:0;width:80%;max-width:300px;transform:translateX(-102%);transition:transform .22s;background:var(--card);padding-top:max(18px,env(safe-area-inset-top))}
+ body.drawer aside{transform:none}
+ body.drawer #scrim{display:block;position:fixed;inset:0;background:#0008;z-index:25}
+ header{display:flex}
+ .brand,.sub{display:none}
+ .msg{max-width:90%}
+ 
+ 
+ 
+}
+.tbar{display:flex;flex-wrap:wrap;gap:8px;padding:2px 2px 4px}
+.tc{display:flex;flex-direction:column;align-items:center;gap:3px;width:52px;background:none;border:none;color:var(--mute);font:inherit;cursor:pointer;padding:0}
+.tc span{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:19px;background:linear-gradient(135deg,var(--s1) 50%,var(--s2) 50%);border:2px solid var(--ln);transition:transform .15s}
+.tc small{font-size:10.5px;line-height:1.2;text-align:center}
+.tc:hover span{transform:scale(1.1)}
+.tc.on{color:var(--text)}
+.tc.on span{border-color:var(--text);box-shadow:0 0 0 3px var(--a)}
+.tcap{font-size:11.5px;color:var(--mute);line-height:1.4;padding:2px 4px}
+#tsheet{display:none;position:fixed;z-index:40;left:0;right:0;bottom:0;max-width:480px;margin:0 auto;background:var(--card);border:1px solid var(--ln);border-radius:20px 20px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -10px 40px #0007}
+#tsheet .tbar{justify-content:center;gap:10px}
+body.sheet #tsheet{display:block}
+body.sheet #scrim{display:block;position:fixed;inset:0;background:#0008;z-index:25}
+html.vv,html.vv body{height:var(--vh)}
+body.kb .dock{display:none}
+textarea::placeholder{color:var(--mute);opacity:.8}
+#send:disabled{opacity:.5}
+#feed,#plist{scrollbar-width:thin;scrollbar-color:#8886 transparent}
+@media(min-width:1121px){.app{border-inline:1px solid var(--ln)}}
+@media(max-height:640px){.rules{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="bg"><i></i><i></i><i></i></div>
+<div id="fx"></div><div id="scrim"></div>
+<div class="app">
+  <aside>
+    <div class="brand"><div class="logo">🐟</div><h1>বেনামী আড্ডা</h1></div>
+    <div class="sub">BU-র বেনামী আড্ডা।<br>লগইন লাগবে না, লজ্জাও না।</div>
+    <div class="h">এখন অনলাইনে — <span id="oc">১</span> জন</div>
+    <div id="plist"></div>
+    <div class="h">🎨 থিম</div><div class="tbar"></div><div class="tcap"></div><div class="rules">📜 <b>ক্যাম্পাস রুলস</b><br>১. <b>@নাম</b> দিয়ে ট্যাগ করো<br>২. ↩ চাপলে রিপ্লাই<br>৩. ঝগড়া বাড়লে 🤖 প্রক্টর-বট রেগে চ্যাট ফ্রিজ করবে<br>৪. সাপ্লি, ভাইভা, রেজাল্ট লিখে দেখো কী হয় 😈</div>
+  </aside>
+  <main>
+    <header>
+      <div class="logo" style="font-size:26px">🐟</div><h1>বেনামী আড্ডা</h1><div class="sp"></div>
+      <button class="pill" id="op"><span class="dotg"></span><b id="oc2">১</b> জন</button>
+      <button class="ic" id="theme" aria-label="থিম বদলাও">🌗</button>
+    </header>
+    <div id="banner"></div>
+    <div class="fw"><div id="feed"><div class="empty" id="empty"><big>🦗</big>এখনো কেউ কিছু বলেনি।<br>প্রথম বোকাটা তুমিই হও!</div></div>
+    <button id="down">↓ নতুন মেসেজ</button></div>
+    <footer>
+      <div id="ment"></div>
+      <div id="rbar"><div id="rtxt"></div><button class="rb" id="rx">✕</button></div>
+      <div class="box"><textarea id="inp" rows="1" maxlength="300" spellcheck="false" autocomplete="off" aria-label="মেসেজ" placeholder="কিছু বলো... (@ দিয়ে ট্যাগ, Enter = পাঠাও)"></textarea><button id="send" aria-label="পাঠাও">➤</button></div>
+      <div class="dock"><div class="me-row">তুমি: <b id="myname"></b> <button class="link" id="reroll">🎲 নাম বদলাও</button></div><div class="credit">🎓 Made with ❤️ for BU</div></div>
+    </footer>
+  </main>
+</div>
+
+<div id="tsheet" role="dialog" aria-label="থিম"><div class="tbar"></div><div class="tcap"></div></div>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script>
+/* ===== SETUP: Firebase Realtime Database URL এখানে বসাও (খালি = ডেমো মোড) ===== */
+const DATABASE_URL = "";
+/* ============================================================================ */
+
+const NAMES=["স্যারের-প্রিয় সিআর","টপার গাই","ব্যাকবেঞ্চের বস","প্রক্সি-মাস্টার","নোট-ভিক্ষুক","সাপ্লি-সম্রাট","ভাইভা-ভীতু ভেড়া","CGPA-কাঁদুনে কাঁকড়া","ক্লাস-পালানো কাক","অ্যাসাইনমেন্ট-কপিমাস্টার","ক্যান্টিনের স্থায়ী বাসিন্দা","চা-দোকানের চেয়ারম্যান","লাইব্রেরির ঘুমন্ত সিংহ","ডেডলাইনের আগের রাতের লেখক","হলের গেটের ভূত","কীর্তনখোলার কচ্ছপ","রোলকলের ফাঁকিবাজ","প্রেজেন্টেশনের ইঁদুর","গ্রুপ-প্রজেক্টের একমাত্র কর্মী","গ্রুপ-প্রজেক্টের ফ্রি-রাইডার","ফার্স্ট বেঞ্চের ক্যাপ্টেন","এক্সটারনালের পোষা বিড়াল","ফর্ম-ফিলাপের যোদ্ধা","\"কিছুই পড়িনি\" মাস্টার","রিটেকের রাজা","সিলেবাস-বহির্ভূত প্রশ্ন","লোডশেডিং-বিলাসী","ডিপার্টমেন্টের দেবদাস","থিসিস-পালানো পথিক","অ্যাটেনডেন্স-ডাকাত"];
+const BOT="প্রক্টর-বট";const TITLE="বেনামী আড্ডা · BU";
+const COLORS=["#ffb703","#ff6b6b","#4cc9f0","#80ed99","#f78fb3","#b794f6","#ffd166","#06d6a0","#ff9f1c","#5eead4"];
+const $=id=>document.getElementById(id);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const bn=n=>String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
+const known=new Set();let peers={};
+const newName=()=>{let n;for(let i=0;i<40;i++){n=pick(NAMES)+" #"+(100+Math.floor(Math.random()*900));if(!known.has(n)&&!Object.values(peers).includes(n))break}return n};
+const hue=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return COLORS[h%COLORS.length]};
+const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+
+let uid=store.get("bk_uid")||(Date.now().toString(36)+Math.random().toString(36).slice(2,8));store.set("bk_uid",uid);
+let name=store.get("bk_name")||newName();store.set("bk_name",name);
+$("myname").textContent=name;
+let off=0;const nowT=()=>Date.now()+off;
+
+/* theme + drawer */
+const root=document.documentElement;
+const THEMES=[
+{id:"dark",i:"🌙",s:"রাত-জাগা",n:"ডেডলাইনের আগের রাত",q:"কাজ আজ রাতেই হবে। আগে কেন করোনি, সেই প্রশ্ন করা নিষেধ।",f:["🌙","☕","📚"]},
+{id:"light",i:"📄",s:"ফ্যাকাশে",n:"পরীক্ষা হলের টিউবলাইট",q:"চোখ জ্বলছে? এটাই আসল সিলেবাস-ব্যথা। ইনভিজিলেটর স্যার তাকিয়ে আছেন।",f:["📄","✏️","😵"]},
+{id:"blackout",i:"🕯️",s:"লোডশেডিং",n:"লোডশেডিং মোড",q:"মোমবাতির আলোয় চ্যাট। রোমান্টিক, শুধু ফোনের চার্জটা ৫%।",f:["🕯️","💡","🦟"]},
+{id:"red",i:"📕",s:"সাপ্লি-রেড",n:"রেজাল্টশিটের লাল কালি",q:"অভিনন্দন, তোমার স্ক্রিনও এখন সাপ্লি পেয়েছে।",f:["📕","💀","❌"]},
+{id:"gold",i:"🏆",s:"৪.০০ স্বপ্ন",n:"CGPA ৪.০০ (শুধু কল্পনায়)",q:"এটাই একমাত্র জায়গা যেখানে ৪.০০ পাওয়া যায়। উপভোগ করো।",f:["🏆","⭐","✨"]},
+{id:"tea",i:"☕",s:"চা-বাকি",n:"চা-দোকানের বাকির খাতা",q:"তোমার নাম খাতায় উঠেছে। থিম ফ্রি, চা ফ্রি না।",f:["☕","🥟","📒"]},
+{id:"matrix",i:"🥸",s:"প্রক্সি",n:"প্রক্সি-হাজিরা মোড",q:"হ্যাকার ভাব নিয়েছো, কিন্তু আসলে হাজিরার প্রক্সি দিচ্ছো। ধরা পড়লে আমি চিনি না।",f:["🥸","💻","🕶️"]}
+];
+let ti=Math.max(0,THEMES.findIndex(t=>t.id===store.get("bk_theme")));
+function applyTheme(announce){
+  const t=THEMES[ti];root.dataset.theme=t.id;store.set("bk_theme",t.id);
+  $("theme").textContent=t.i;document.querySelectorAll(".tc").forEach(b=>{const on=b.dataset.id===t.id;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});document.querySelectorAll(".tcap").forEach(c=>c.textContent=t.i+" "+t.n);
+  const mc=document.querySelector("meta[name=theme-color]");if(mc)mc.content=getComputedStyle(root).getPropertyValue("--bg").trim();
+  if(announce){sys(t.i+" থিম: "+t.n+" — "+t.q,"theme");fx(t.f,14)}
+}
+const SW={dark:["#0d1613","#ffb703"],light:["#fff7e8","#e4572e"],blackout:["#050403","#ff9a1f"],red:["#1a0709","#ff5a5f"],gold:["#0a0f1f","#ffd700"],tea:["#2a1b12","#f0be78"],matrix:["#020a04","#39ff14"]};
+document.querySelectorAll(".tbar").forEach(bar=>THEMES.forEach((t,i)=>{const b=document.createElement("button");b.className="tc";b.dataset.id=t.id;b.title=t.n;b.setAttribute("aria-label",t.s);b.style.setProperty("--s1",SW[t.id][0]);b.style.setProperty("--s2",SW[t.id][1]);b.innerHTML="<span>"+t.i+"</span><small>"+t.s+"</small>";b.onclick=()=>{ti=i;applyTheme(true);document.body.classList.remove("sheet")};bar.append(b)}));
+$("theme").onclick=()=>document.body.classList.toggle("sheet");applyTheme(false);
+$("op").onclick=()=>document.body.classList.add("drawer");
+$("scrim").onclick=()=>document.body.classList.remove("drawer","sheet");
+addEventListener("keydown",e=>{if(e.key==="Escape")document.body.classList.remove("drawer","sheet")});
+
+/* ---------- effects ---------- */
+const fxEl=$("fx");let fxT;const RM=matchMedia("(prefers-reduced-motion:reduce)");
+function fx(list,n=22,mode){
+  if(document.hidden||RM.matches)return;
+  if(mode){fxEl.className=mode;clearTimeout(fxT);fxT=setTimeout(()=>fxEl.className="",2600)}
+  if(mode==="shake"){document.body.classList.add("shake");setTimeout(()=>document.body.classList.remove("shake"),1100)}
+  const fr=document.createDocumentFragment();
+  for(let i=0;i<n;i++){
+    const s=document.createElement("span");s.className="pt";s.textContent=pick(list);
+    const d=2.4+Math.random()*2.2;
+    s.style.cssText=`left:${Math.random()*100}%;font-size:${18+Math.random()*22}px;animation-duration:${d}s;animation-delay:${Math.random()*.9}s;--dx:${(Math.random()-.5)*160}px;--r:${(Math.random()-.5)*720}deg`;
+    fr.append(s);setTimeout(()=>s.remove(),(d+1.2)*1000);
+  }
+  fxEl.append(fr);
+}
+const RULES=[
+ [/রেজাল্ট|result|cgpa|সিজিপিএ|গ্রেড/i,["📉","😭","💔"],""],
+ [/ছুটি|বন্ধ(?![\u09C1\u09C2])|হরতাল|ক্লাস নেই|cancel/i,["🎉","🎊","🥳"],""],
+ [/ভাইভা|viva|প্রেজেন্টেশন|presentation|ক্লাস টেস্ট|মিডটার্ম|ফাইনাল|midterm/i,["😱","😰","🫠"],"shake"],
+ [/সাপ্লি|ফেইল|fail|রিটেক|ড্রপ/i,["💀","☠️","🪦"],""],
+ [/চায়ের|ক্যান্টিন|সিঙ্গারা|চা খাবি|চা খাই/i,["☕","🥟","🍵"],""],
+ [/লোডশেডিং|বিদ্যুৎ|কারেন্ট|ইন্টারনেট নেই|load ?shedding/i,["💡","🕯️"],"flick"],
+ [/হাহা|😂|🤣|lol|haha/i,["😂","🤣"],""],
+ [/ক্রাশ|প্রেম|crush|💘/i,["💘","💖","🌸"],""],
+ [/টপার|এ প্লাস|a\+|4\.00/i,["⭐","🏆","📚"],""],
+ [/ঘুম|ঘুমা|ঘুমাই/i,["😴","💤"],""]
+];
+function keyFx(t){for(const [re,em,mode] of RULES)if(re.test(t)){fx(em,20,mode);return true}return false}
+
+/* ---------- state ---------- */
+const feed=$("feed"),inp=$("inp");
+const seen=new Set(),msgs=new Map();known.add(name);
+let reply=null,unread=0,missed=0,lastBotT=0,frozen=false,lastSend=0;
+const nearBottom=()=>feed.scrollHeight-feed.scrollTop-feed.clientHeight<150;
+
+/* mentions */
+let mre=null;
+function rebuildRe(){const ns=[...known,BOT].sort((a,b)=>b.length-a.length).map(esc);mre=new RegExp("@("+ns.join("|")+")","g")}
+rebuildRe();
+function fill(el,text){
+  if(!text.includes("@")){el.append(text);return}
+  mre.lastIndex=0;let i=0,m;
+  while((m=mre.exec(text))){
+    if(m.index>i)el.append(text.slice(i,m.index));
+    const s=document.createElement("span");s.className="mn"+(m[1]===name?" self":"");s.textContent=m[0];el.append(s);
+    i=m.index+m[0].length;
+  }
+  el.append(text.slice(i));
+}
+const stripM=t=>{mre.lastIndex=0;return t.replace(mre,"")};
+
+/* ---------- render ---------- */
+function addMsg(id,m){
+  if(seen.has(id))return;
+  if(!m||typeof m.c!=="string"||typeof m.n!=="string")return;m.c=m.c.slice(0,300);m.n=m.n.slice(0,60);
+  if(m.r&&(typeof m.r.n!=="string"||typeof m.r.c!=="string"||typeof m.r.i!=="string"))m.r=null;else if(m.r){m.r.n=m.r.n.slice(0,60);m.r.c=m.r.c.slice(0,80)}
+  seen.add(id);msgs.set(id,m);
+  if(!m.b&&!known.has(m.n)){known.add(m.n);rebuildRe()}
+  const e=$("empty");if(e)e.remove();
+  const fresh=nowT()-(m.t||0)<12000,mine=m.u===uid;
+  const toMe=!mine&&!m.b&&(m.c.includes("@"+name)||(m.r&&msgs.get(m.r.i)&&msgs.get(m.r.i).u===uid));
+  const stick=nearBottom()||mine;
+  const d=document.createElement("div");d.className="msg"+(mine?" me":"")+(m.b?" bot":"")+(m.k==="rage"||m.k==="freeze"?" rage":"")+(toMe?" ment":"");d.dataset.id=id;
+  const w=document.createElement("div");w.className="who";w.textContent=m.b?"🤖 "+BOT:(mine?"তুমি":m.n);
+  if(!m.b&&!mine)w.style.color=hue(m.n);
+  w.onclick=()=>{if(!mine&&!m.b)addMention(m.n)};
+  const b=document.createElement("div");b.className="bub";
+  if(m.r){const q=document.createElement("div");q.className="quote";const qb=document.createElement("b");qb.textContent=m.r.n;q.append(qb,m.r.c);q.onclick=()=>jump(m.r.i);b.append(q)}
+  fill(b,m.c);
+  const t=document.createElement("div");t.className="meta";
+  const ts=document.createElement("span");ts.textContent=bn(new Date(m.t||Date.now()).toLocaleTimeString("bn-BD",{hour:"numeric",minute:"2-digit"}));
+  const rb=document.createElement("button");rb.className="rb";rb.textContent="↩ রিপ্লাই";rb.onclick=()=>setReply(id);
+  t.append(ts,rb);d.append(w,b,t);feed.append(d);
+  while(feed.children.length>150){const f=feed.firstChild;if(f.dataset&&f.dataset.id)msgs.delete(f.dataset.id);f.remove()}
+  if(stick){feed.scrollTop=feed.scrollHeight}else if(!mine){missed++;const dn=$("down");dn.style.display="block";dn.textContent="↓ "+bn(missed)+"টি নতুন"}
+  if(document.hidden&&!mine&&fresh){unread++;document.title="("+bn(unread)+") "+TITLE}
+  if(m.b&&m.t>lastBotT)lastBotT=m.t;
+  if(!fresh)return;
+  if(m.b&&m.k==="freeze")doFreeze(10);
+  else if(m.b&&m.k==="rage"){fx(["🔥","💢","😡"],24,"red")}
+  else if(!m.b){
+    const hit=keyFx(m.c);
+    if(toMe){fx(["✨","📣","🔔"],10);if(navigator.vibrate)navigator.vibrate(60)}
+    if(mine)afterOwn(m,hit);
+  }
+}
+function jump(id){const el=feed.querySelector('[data-id="'+CSS.escape(id)+'"]');if(!el)return;el.scrollIntoView({block:"center",behavior:"smooth"});el.classList.add("hl");setTimeout(()=>el.classList.remove("hl"),1600)}
+$("down").onclick=()=>{feed.scrollTo({top:feed.scrollHeight,behavior:"smooth"})};
+feed.addEventListener("scroll",()=>{if(nearBottom()){missed=0;$("down").style.display="none"}},{passive:true});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden){unread=0;document.title=TITLE}});
+function sys(t,key){if(key){const o=feed.querySelector('.sys[data-k="'+key+'"]');if(o)o.remove()}const s=document.createElement("div");s.className="sys";if(key)s.dataset.k=key;s.textContent=t;const st=nearBottom();feed.append(s);if(st)feed.scrollTop=feed.scrollHeight}
+
+/* reply */
+function setReply(id){
+  const m=msgs.get(id);if(!m)return;
+  reply={i:id,n:m.b?BOT:m.n,c:[...m.c].slice(0,60).join("")};
+  $("rbar").style.display="flex";$("rtxt").innerHTML="";
+  const b=document.createElement("b");b.textContent=reply.n;$("rtxt").append("↩ ",b," · "+reply.c);inp.focus();
+}
+$("rx").onclick=()=>{reply=null;$("rbar").style.display="none"};
+
+/* online list */
+function renderPeers(){
+  const box=$("plist");box.innerHTML="";
+  const ids=Object.keys(peers);const n=Math.max(1,ids.length);
+  $("oc").textContent=bn(n);$("oc2").textContent=bn(n);
+  const mk=(nm,label,c)=>{const b=document.createElement("button");b.className="p";const i=document.createElement("i");i.style.color=i.style.background=c;const s=document.createElement("span");s.textContent=label;b.append(i,s);b.onclick=()=>{addMention(nm);document.body.classList.remove("drawer")};box.append(b)};
+  mk(BOT,"🤖 "+BOT,"#a855f7");
+  ids.forEach(k=>{const nm=peers[k];if(k===uid)mk(nm,nm+" (তুমি)","#2ecc71");else mk(nm,nm,hue(nm))});
+  if(!ids.length)mk(name,name+" (তুমি)","#2ecc71");
+}
+
+/* mention popup */
+function addMention(nm){inp.value+=(inp.value&&!/\s$/.test(inp.value)?" ":"")+"@"+nm+" ";inp.focus();inp.dispatchEvent(new Event("input"))}
+const mbox=$("ment");
+function showMent(){
+  const mt=inp.value.slice(0,inp.selectionStart).match(/@([^\s@]*)$/);
+  if(!mt){mbox.style.display="none";return}
+  const q=mt[1].replace(/\s/g,"").toLowerCase();
+  const cand=[BOT,...new Set([...Object.values(peers),...known])].filter(n=>n!==name&&n.replace(/\s/g,"").toLowerCase().includes(q)).slice(0,7);
+  if(!cand.length){mbox.style.display="none";return}
+  mbox.innerHTML="";
+  cand.forEach(n=>{const b=document.createElement("button");b.className="p";b.style.width="100%";b.textContent="@"+n;b.onpointerdown=e=>{e.preventDefault();const pos=inp.selectionStart;const before=inp.value.slice(0,pos).replace(/@([^\s@]*)$/,"@"+n+" ");inp.value=before+inp.value.slice(pos);mbox.style.display="none";inp.focus()};mbox.append(b)});
+  mbox.style.display="block";
+}
+
+/* ---------- backend ---------- */
+let send,setMe=()=>{};
+if(DATABASE_URL&&window.firebase){
+  firebase.initializeApp({databaseURL:DATABASE_URL});
+  const db=firebase.database();
+  db.ref(".info/serverTimeOffset").on("value",s=>off=s.val()||0);
+  db.ref("messages").orderByChild("t").limitToLast(80).on("child_added",s=>addMsg(s.key,s.val()));
+  send=m=>{const r=db.ref("messages").push();r.set({...m,t:firebase.database.ServerValue.TIMESTAMP}).catch(()=>sys("⚠️ মেসেজ যায়নি। নেট বা ডাটাবেস পারমিশন চেক করো।","err"))};
+  const me=db.ref("presence/"+uid+"-"+Math.random().toString(36).slice(2,7));
+  setMe=()=>me.set({n:name,u:uid});
+  let was=0;db.ref(".info/connected").on("value",s=>{if(s.val()){was=1;const o=feed.querySelector('.sys[data-k="conn"]');if(o)o.remove();me.onDisconnect().remove();setMe()}else if(was)sys("📡 নেট চলে গেছে। ফিরলে নিজে থেকেই জুড়ে যাবে।","conn")});
+  db.ref("presence").on("value",s=>{peers={};s.forEach(c=>{const v=c.val();if(v&&v.n){peers[v.u||c.key]=v.n;known.add(v.n)}});rebuildRe();renderPeers()});
+}else{
+  const bc="BroadcastChannel" in window?new BroadcastChannel("bokbokom"):null;
+  if(bc)bc.onmessage=e=>addMsg(e.data.id,e.data.m);
+  send=m=>{const x={id:"d"+Date.now()+Math.random(),m:{...m,t:Date.now()}};addMsg(x.id,x.m);bc&&bc.postMessage(x)};
+  setTimeout(()=>sys("🧪 ডেমো মোড: শুধু একই ব্রাউজারের ট্যাবে চ্যাট চলছে। সবার সাথে চালাতে DATABASE_URL বসাও।","demo"),1500);
+  peers[uid]=name;renderPeers();
+}
+renderPeers();
+
+/* ---------- send ---------- */
+function go(){
+  if(frozen)return;
+  const c=inp.value.trim();if(!c)return;
+  const now=Date.now();if(now-lastSend<700)return;lastSend=now;
+  const m={n:name,c:c.slice(0,300),u:uid};if(reply)m.r=reply;
+  send(m);inp.value="";inp.style.height="auto";mbox.style.display="none";
+  reply=null;$("rbar").style.display="none";inp.focus();
+}
+$("send").onclick=go;
+inp.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing&&!matchMedia("(hover:none) and (pointer:coarse)").matches){e.preventDefault();go()}});
+inp.addEventListener("input",()=>{inp.style.height="auto";inp.style.height=Math.min(inp.scrollHeight,110)+"px";showMent()});
+$("reroll").onclick=()=>{name=newName();store.set("bk_name",name);known.add(name);rebuildRe();$("myname").textContent=name;peers[uid]=name;setMe();renderPeers();sys("নতুন পরিচয়: "+name+" 🎭","reroll")};
+
+/* ---------- প্রক্টর-বট ---------- */
+const HEAT=/চুপ|ফালতু|গাধা|বোকা|হারামি|শালা|বাজে(?!ট)|মাথা খারাপ|ছাগল|stupid|idiot|shut up|noob|পাগল|বেয়াদব|অসহ্য|যা ভাগ|(^|[^\u0980-\u09FF])ভাগ($|[^\u0980-\u09FF])/i;
+const heatOf=x=>{
+  const t=stripM(x.c);let s=0;
+  if(HEAT.test(t))s+=2;
+  const L=t.replace(/[^A-Za-z]/g,"");if(L.length>=5&&L.replace(/[^A-Z]/g,"").length/L.length>.7)s+=2;
+  if(/!{3,}|\?{3,}/.test(t))s+=1;
+  if(/😡|🤬|💢/.test(t))s+=2;
+  return s;
+};
+const L1=["এই এই! সবাই একটু শান্ত হও। নইলে প্রক্টরিয়াল বডির নোটিসে নাম উঠবে। 📢","ভাই-বোনেরা, চা খেয়ে মাথা ঠান্ডা করো। ঝগড়া করে CGPA বাড়ে না। ☕"];
+const L2=["আমি বলছি থামো! এখনই থামো, নইলে ডিসিপ্লিনারি কমিটি ডাকবো! 😠","স্যার জানতে পারলে কিন্তু সবাইকে কমন-ফেইল দেবে! আমি সিরিয়াস! 😡"];
+const L3=["ব্যস! অনেক হয়েছে! সবার চ্যাট ১০ সেকেন্ডের জন্য ফ্রিজ! ঠান্ডা হয়ে ভাবো তুমি কী করেছো! 🧊🔥"];
+const KW=[[/সাপ্লি/,"সাপ্লি দিলে জীবন শেষ হয় না, শুধু সেমিস্টারটা শেষ হতে চায় না। 📚"],[/ভাইভা/,"ভাইভায় ভয় পেও না। স্যার তোমার চেয়ে বেশি কিছু জানেন না, মনে মনে এটাই ভেবো। 😌"],[/রেজাল্ট|cgpa|সিজিপিএ/i,"রেজাল্ট বের হলে আমি দায়ী নই। CGPA-কে ক্ষমা করো, সে নিজেও কষ্টে আছে। 🥲"],[/ছুটি|বন্ধ(?![\u09C1\u09C2])/,"ছুটির খবর কনফার্ম না হলে ক্লাসে যাও। ডিপার্টমেন্ট সবসময় ছুটির দিনেই ক্লাস নেয়। 🙃"],[/লোডশেডিং|বিদ্যুৎ|কারেন্ট/,"লোডশেডিং চলছে? তাহলে এই চ্যাট পড়ছে কে? 🕯️"],[/অ্যাসাইনমেন্ট|assignment/i,"অ্যাসাইনমেন্ট কপি করলে অন্তত নামটা বদলাও। 😏"]];
+function botSay(c,k){send({n:BOT,c,u:"bot",b:1,k:k||"say"})}
+function afterOwn(m,hit){
+  const now=nowT();
+  if(m.c.includes("@"+BOT)){if(now-lastBotT>6000)botSay("ডেকেছো? আমি "+BOT+"। গরম হলে ঠান্ডা করি, ঠান্ডা থাকলে গরম করি। 😎");return}
+  const rec=[...msgs.values()].filter(x=>!x.b&&now-x.t<25000);
+  const score=rec.reduce((a,x)=>a+heatOf(x),0);
+  const botAge=now-lastBotT;
+  if(score>=14&&botAge>40000)return botSay(pick(L3),"freeze");
+  if(score>=9&&botAge>15000)return botSay(pick(L2),"rage");
+  if(score>=5&&botAge>20000)return botSay(pick(L1));
+  if(!hit&&botAge<25000)return;
+  if(botAge>25000&&Math.random()<.55)for(const [re,l] of KW)if(re.test(m.c)){botSay(l);break}
+}
+function doFreeze(sec){
+  if(frozen)return;frozen=true;inp.disabled=true;$("send").disabled=true;
+  fx(["🧊","❄️","🔥"],26,"red");document.body.classList.add("shake");setTimeout(()=>document.body.classList.remove("shake"),1100);
+  const old=inp.placeholder;let n=sec;
+  const tick=()=>{inp.placeholder="🧊 প্রক্টর-বট চ্যাট ফ্রিজ করেছে... ঠান্ডা হও ("+bn(n)+")";if(n--<=0){clearInterval(iv);frozen=false;inp.disabled=false;$("send").disabled=false;inp.placeholder=old}};
+  const iv=setInterval(tick,1000);tick();
+}
+setTimeout(()=>{if(!msgs.size)sys("স্বাগতম, "+name+"! 👋")},1600);
+
+/* ---------- keyboard / viewport (mobile) ---------- */
+let stick0=true;feed.addEventListener("scroll",()=>{stick0=nearBottom()},{passive:true});
+(()=>{const v=window.visualViewport;if(!v)return;const h=document.documentElement;h.classList.add("vv");
+const set=()=>{h.style.setProperty("--vh",v.height+"px");scrollTo(0,0);requestAnimationFrame(()=>{if(stick0)feed.scrollTop=feed.scrollHeight})};
+v.addEventListener("resize",set);v.addEventListener("scroll",()=>scrollTo(0,0));set()})();
+inp.addEventListener("focus",()=>{if(matchMedia("(hover:none) and (pointer:coarse)").matches)document.body.classList.add("kb")});
+inp.addEventListener("blur",()=>document.body.classList.remove("kb"));
+$("send").addEventListener("pointerdown",e=>e.preventDefault());
+
+/* ---------- প্রক্টর-বট: মাঝে মাঝে ঝগড়া-সতর্কতা ---------- */
+const CAUTION=[
+"📢 জরুরি বিজ্ঞপ্তি: ঝগড়া করলে কোনো ক্রেডিট পাওয়া যায় না। ভদ্র থাকলেও যায় না, তবে অন্তত শান্তি পাওয়া যায়। 🕊️",
+"👮 প্রক্টর-বট বলছে: রাগ উঠলে আগে এক কাপ চা, তারপর টাইপ। সাধারণত টাইপ করার আগেই রাগ জল হয়ে যায়। ☕",
+"⚠️ সাবধান! ঝগড়া শুরু হলে সবার সেমিস্টার ফি আবার চাইবো। (এই ক্ষমতা আমার নেই, তবু ভয় পাও।) 😈",
+"📚 মনে করিয়ে দিচ্ছি: যে যত তর্ক করে, ভাইভায় তত কম কথা বলে। শক্তি জমিয়ে রাখো। 😌",
+"🧊 আমি এখনও ঠান্ডা আছি। কেউ আমাকে গরম হতে বাধ্য করো না। ফ্রিজ বাটন আমার হাতেই। 🔥",
+"🤝 সবাই বেনামী, তাই বলে বেয়াদব হওয়া যাবে না। বেনামী মানে নামহীন, ভদ্রতাহীন না।",
+"📝 আজকের উপদেশ: ‘তুই আগে শুরু করেছিস’ বলে আজ পর্যন্ত কেউ ঝগড়া জেতেনি। ইতিহাস সাক্ষী। 🏛️",
+"🪞 রুটিন চেক: সবাই ঠিক আছো তো? কাউকে কিছু বলার আগে আয়নায় একবার তাকিয়ে নিও।",
+"🎓 এটা ডিপার্টমেন্টের মিটিং নয়। এখানে শোকজ করার ক্ষমতা শুধু আমার। 😎",
+"😴 এত শান্ত কেন সবাই? সন্দেহজনক। নিশ্চয়ই নোট কপি করছো। ঝগড়া না করলে এবারের মতো মাফ।"
+];
+let lastCaution=-1;
+const isLeader=()=>{const ks=Object.keys(peers).sort();return !ks.length||ks[0]===uid};
+function botTick(){
+  setTimeout(botTick,70000+Math.random()*80000);
+  if(frozen||!isLeader())return;
+  const now=nowT();
+  if(now-lastBotT<75000)return;
+  const lastHuman=[...msgs.values()].filter(x=>!x.b).reduce((a,x)=>Math.max(a,x.t||0),0);
+  if(!lastHuman||now-lastHuman>240000)return;
+  let i;do{i=Math.floor(Math.random()*CAUTION.length)}while(i===lastCaution&&CAUTION.length>1);
+  lastCaution=i;botSay(CAUTION[i]);
+}
+setTimeout(botTick,50000+Math.random()*40000);
+
+/* ---------- বকবকম্ সাবটাইটেল: প্রতিজনকে এলোমেলো একটা করে বাণী ---------- */
+const BANI=["ক্লাসে ঢুকলে স্যার বলেন 'আজ সহজ', পরীক্ষায় এসে দেখা যায় সহজের সংজ্ঞাই আলাদা। 😌", "সিলেবাস শেষ করার সবচেয়ে ভালো উপায়: পরীক্ষার আগের রাতে শুরু করা। 🌙", "অ্যাটেনডেন্স ৭৫% লাগে, আর ঘুম ১০০%। হিসাব মেলাতে গিয়ে সবাই প্রক্সিতে বিশ্বাসী। 🥸", "CGPA হলো সেই জিনিস, যা তুমি ভাবো তোমার কাছে আছে, আসলে সে তোমাকে ধরে রেখেছে। 📉", "নোট চাইতে গেলে সবাই বন্ধু, নোট দিতে গেলে সবাই ব্যস্ত। 📒", "গ্রুপ প্রজেক্টে পাঁচজন নাম দেয়, কাজ করে একজন, সার্টিফিকেট নেয় সবাই। 🏆", "ভাইভার আগে সবাই বিনয়ী হয়ে যায়। ভাইভার পরে আবার যে-কে-সেই। 😇", "লাইব্রেরিতে বই পড়ার চেয়ে ঘুমানোর রেকর্ডই বেশি। 😴", "রেজাল্টের আগের রাতে ঘুম আসে না, রেজাল্টের পরে ঘুম ভাঙে না। 💀", "ডেডলাইন যত কাছে, মেধা তত জেগে ওঠে। সেজন্যই আমরা আগে শুরু করি না। ⏰", "স্যার বললেন 'প্রশ্ন আছে?' পুরো ক্লাস একসাথে চোখ নামালো, জীবনের সবচেয়ে ঐক্যবদ্ধ মুহূর্ত। 👀", "ক্যান্টিনের চা-সিঙ্গারা আর পরীক্ষার প্রস্তুতি, দুটোই 'পরে শুরু করবো' শ্রেণির জিনিস। ☕", "ফার্স্ট বেঞ্চে বসা মানে স্যারের চোখে পড়া। ব্যাকবেঞ্চে বসা মানে জীবনের চোখে পড়া। 🪑", "অ্যাসাইনমেন্ট জমা দেওয়ার আগে নাম বদলাতে ভুলো না। কপি করলেও অন্তত ভদ্রভাবে করো। 😏", "সাপ্লি দিলে জীবন শেষ হয় না, শুধু সেমিস্টারটা শেষ হতে চায় না। 📚", "ক্লাস টেস্টের আগের দিন সবাই বলে 'কিছুই পড়িনি'। রেজাল্টে দেখা যায় ওরাই টপার। 🤥", "আজকের লেকচারের সারমর্ম: স্যার কথা বলেছেন, আমরা ঘড়ি দেখেছি। 🕐", "প্রেজেন্টেশনের স্লাইড দেখে মনে হয় রাত তিনটায় বানানো। কারণ সত্যিই তাই। 🖥️", "পরীক্ষার হলে সবচেয়ে জ্ঞানী ব্যক্তি হলো সামনের জন, আর সবচেয়ে আশাবাদী হলো পেছনের জন। 📝", "বাংলাদেশের সবচেয়ে বড় রহস্য: ক্লাসের দিন ছুটি আর ছুটির দিন ক্লাস। 🙃", "স্যারের মেইলে রিপ্লাই আসে সেমিস্টার শেষের পরের সেমিস্টারে। 📧", "থিসিস হলো সেই প্রেম, যেখানে সুপারভাইজার সবসময় বলে 'আরেকটু ঠিক করো'। 💔", "ইন্টারনেট নেই, তবু ফেসবুকে 'ইনভিজিবল' থাকার সময় বের করে ফেলি। 📶", "ফর্ম ফিলাপের লাইনে দাঁড়ানোই আসল পরীক্ষা। পাশ করলে বিনা পুরস্কার। 🧾", "হলের গেট বন্ধ হওয়ার সময় সবাই দৌড়ায়। ক্লাসের সময় কেউ দৌড়ায় না। 🏃", "রোল কলের সময় 'ইয়েস স্যার' বলা মানে শরীর না, শুধু গলা হাজির। 🎤", "যে বলে 'আজ পড়বোই', সে-ই সবচেয়ে বেশি ফোন স্ক্রল করে। 📱", "সিলেবাস-বহির্ভূত প্রশ্ন আসে, কারণ স্যারের ইচ্ছা হলো আমাদের কাঁদানো। 😭", "টপাররা বলে 'এবার একদম পড়িনি', আর রেজাল্ট দেখে সন্দেহ জাগে ওদের ডিকশনারিতে 'পড়া' শব্দের অর্থ আলাদা। 🤨", "ক্লাসে প্রথম ঘণ্টা মানেই অর্ধেক জাতির অনুপস্থিতি, বাকি অর্ধেকের অর্ধেক ঘুমন্ত। 🛌", "গ্রুপ চ্যাটে 'সবাই দেখে নাও' মানে কেউ দেখেনি, কেউ রিপ্লাই দেবে না। 👁️", "স্যারের হাতের লেখা বোঝা যায় না, তবু নাম্বার ঠিকই কাটা যায়। ✍️", "পরীক্ষায় সবচেয়ে সহজ প্রশ্নটাই সবচেয়ে কঠিন, কারণ ওটা আমি পড়িনি। 🧠", "ক্লাসমেটের সেই নোটের পাতা আছে, যার বর্ণনা শুধু তার নিজেই বোঝে। 📓", "রিটেক দিলে নতুন বন্ধু পাওয়া যায়, নতুন সিলেবাস বাদে। 🔁", "ফাইনালের আগের সপ্তাহে সবাই সন্ন্যাসী, ফাইনালের পরের দিন সবাই পর্যটক। 🧘", "ডিপার্টমেন্টের করিডোরে দাঁড়িয়ে আড্ডা মানেই সবাই পড়াশোনা নিয়ে ব্যস্ত, শুধু বিষয়টা পড়াশোনা না। 🗣️", "স্যার বললেন 'আজ তাড়াতাড়ি শেষ করবো'। ঘড়ি বললো 'আমি তো আছিই'। ⌛", "যে ছেলে বা মেয়ে সবসময় ক্লাসে প্রথম, সে-ই সবার নোট চাওয়ার একমাত্র আশা। 🧑‍🏫", "ভাইভার প্রশ্ন একটাই, উত্তর হাজারটা, আর কোনোটাই মনে পড়ে না। 🧐", "ফোনে ৯৯% চার্জ আর পরীক্ষায় ০% আত্মবিশ্বাস। 🔋", "প্রক্সি দেওয়া মানে বন্ধুত্বের চূড়ান্ত পরীক্ষা, ধরা পড়লে বন্ধুত্ব ফেইল। 🤝", "স্কলারশিপের ফর্ম ফিলাপ করতে গিয়ে সবাই আবিষ্কার করে, তারা এত ডকুমেন্টের মালিক। 📄", "চা-দোকানের বাকির খাতা আসলে আমাদের সবচেয়ে সৎ একাডেমিক রেকর্ড। 📒", "ঝগড়া করলে নম্বর বাড়ে না। প্রক্টর-বট ঠান্ডা মাথায় লিখে রাখছে। ✍️", "সবাই 'আজ আর দেরি নয়' বলে ঘুমায়, আর পরদিন ক্লাসে দেরি করে ঢোকে। 🚪", "ক্লাসের সবচেয়ে সাহসী কাজ: স্যারের সামনে 'স্যার, বুঝিনি' বলা। 🦁", "লোডশেডিং হলে ক্লাসের কেউ দুঃখ পায় না, কারণ স্লাইডও আসে না। 🕯️", "পরীক্ষার হলে ঘড়ির কাঁটা সবচেয়ে দ্রুত চলে। ক্লাসে সবচেয়ে ধীরে। 🕰️", "নোটিস বোর্ডে নতুন নোটিস মানেই ধরে নাও, দুঃসংবাদ কিংবা আরেকটা ফর্ম। 📌", "যে বলে 'আমি তো কিছুই জানি না', রেজাল্টে সে-ই ফার্স্ট। যে বলে 'সব জানি', সে সাপ্লিতে ফার্স্ট। 🎭", "গ্রুপ-ফটোতে সবাই হাসে, রেজাল্টের পরে সবাই আলাদা হয়ে যায়। 📸", "ক্লাসের সময় মনে হয় ছুটি কবে, ছুটিতে মনে হয় ক্লাস কবে। এটাই মানবজীবনের পরম সত্য। 🌀", "ইন্টার্নশিপের বিজ্ঞাপন বলে 'অভিজ্ঞতা চাই', আর আমরা বলি 'অভিজ্ঞতার জন্য ইন্টার্নশিপ চাই'। 🔄", "লাইব্রেরির এসি সবচেয়ে ভালো শিক্ষক, কারণ সে ঠান্ডা মাথায় সবাইকে ঘুম পাড়ায়। ❄️", "স্যারের জোকে সবাই হাসে, কারণ নাম্বার জোকের চেয়ে বড় গম্ভীর বিষয়। 😂", "মেধার সবচেয়ে বড় প্রমাণ: ১০ মিনিট আগে এসে ১০ মিনিটে পুরো সিলেবাস শেষ করা। 🚀", "যে এখনো এই লাইনটা পড়ছো, ক্লাসের পড়া কি শেষ? না? তাহলে ঠিক আছে, আমরা একই নৌকায়। 🛶"];
+let bag=[];
+function nextBani(){if(!bag.length)bag=BANI.map((_,i)=>i).sort(()=>Math.random()-.5);return BANI[bag.pop()]}
+const banEl=$("banner");
+function showBani(){banEl.classList.add("fade");setTimeout(()=>{banEl.textContent="📜 "+nextBani();banEl.classList.remove("fade")},350)}
+banEl.textContent="📜 "+nextBani();
+banEl.title="ট্যাপ করলে নতুন বাণী";banEl.onclick=showBani;
+setInterval(()=>{if(!document.hidden)showBani()},30000+Math.floor(Math.random()*15000));
+</script>
+</body>
+</html>
